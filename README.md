@@ -57,7 +57,7 @@ http://addis-eats-restaurant2.vercel.app/
 ### Personal Developer Portfolio
 A personal website showcasing my development experience, technical skills, and selected projects.
 
-https://github.com/Jiksa-Segni/Jiksa-Segni-Portfolio
+https://jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app/
 
 ---
 
