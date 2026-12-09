@@ -101,7 +101,7 @@ I'm interested in connecting with developers, researchers, engineering teams, an
 - Email: jiksasegni21@gmail.com
 - LinkedIn: https://www.linkedin.com/in/jiksa-segni-6a1a9a30a
 - Personal Portfolio:- https://jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app/
-- Telegram:- @N_i_rgb_ye
+- Telegram:- https://t.me/N_i_rgb_ye
 
 ---
 
