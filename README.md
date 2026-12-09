@@ -51,12 +51,13 @@ A full-stack food ordering application designed to connect customers with restau
 
 **Technologies:** Next.js, React, JavaScript
 
-(https://github.com/Jiksa-Segni/Addis-Eats-next-js)
+Live Demo
+http://addis-eats-restaurant2.vercel.app/
 
 ### Personal Developer Portfolio
 A personal website showcasing my development experience, technical skills, and selected projects.
 
-(https://github.com/Jiksa-Segni/Jiksa-Segni-Portfolio)
+https://github.com/Jiksa-Segni/Jiksa-Segni-Portfolio
 
 ---
 
@@ -96,9 +97,11 @@ Computer Engineering Stream
 
 I'm interested in connecting with developers, researchers, engineering teams, and academic communities.
 
-- GitHub: [Jiksa-Segni](https://github.com/Jiksa-Segni)
+- GitHub: https://github.com/Jiksa-Segni
 - Email: jiksasegni21@gmail.com
 - LinkedIn: https://www.linkedin.com/in/jiksa-segni-6a1a9a30a
+- Personal Portfolio:- https://jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app/
+- Telegram:- @N_i_rgb_ye
 
 ---
 
