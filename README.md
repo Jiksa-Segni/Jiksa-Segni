@@ -52,12 +52,10 @@ A full-stack food ordering application designed to connect customers with restau
 **Technologies:** Next.js, React, JavaScript
 
 Live Demo
-http://addis-eats-restaurant2.vercel.app/
+
 
 ### Personal Developer Portfolio
 A personal website showcasing my development experience, technical skills, and selected projects.
-
-https://jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app/
 
 ---
 
@@ -100,7 +98,7 @@ I'm interested in connecting with developers, researchers, engineering teams, an
 - GitHub: https://github.com/Jiksa-Segni
 - Email: jiksasegni21@gmail.com
 - LinkedIn: https://www.linkedin.com/in/jiksa-segni-6a1a9a30a
-- Personal Portfolio:- https://jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app/
+- Personal Portfolio:-
 - Telegram:- https://t.me/N_i_rgb_ye
 
 ---
